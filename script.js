@@ -24693,8 +24693,16 @@
           /* @__PURE__ */ jsxs("main", { className: "mx-auto max-w-5xl px-4 py-6 pb-32 sm:px-6", children: [
             /* @__PURE__ */ jsxs("div", { className: "mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#3c2a21] bg-[#221712]/90 p-3.5 backdrop-blur-sm sm:px-5", children: [
               /* @__PURE__ */ jsxs("div", { className: "flex items-center gap-2 text-xs sm:text-sm text-[#d4bca7]", children: [
-                /* @__PURE__ */ jsx(MapPin, { className: "h-4 w-4 text-[#ea580c] shrink-0" }),
-                /* @__PURE__ */ jsx("span", { className: "font-medium text-[#f7ede2]", children: "Larkspur Community Park, CO" }),
+                /* @__PURE__ */ jsx(MapPin, { className: "h-4 w-4 text-emerald-400 shrink-0" }),
+                /* @__PURE__ */ jsx(
+                  "a",
+                  {
+                    href: "geo:39.230556,-104.883611?q=39.230556,-104.883611",
+                    className: "inline-block md:hidden font-bold text-emerald-400 underline decoration-emerald-500/50 hover:text-emerald-300",
+                    children: "Open in Maps"
+                  }
+                ),
+                /* @__PURE__ */ jsx("span", { className: "hidden md:inline font-medium text-[#f7ede2]", children: "Larkspur Community Park, CO" }),
                 /* @__PURE__ */ jsx("span", { className: "text-[#6d5140]", children: "\u2022" }),
                 /* @__PURE__ */ jsx("span", { children: "Year-round Sandwich Shop" })
               ] }),
@@ -24768,7 +24776,39 @@
                 },
                 item.id
               )) })
-            ] }, catSection.category)) })
+            ] }, catSection.category)) }),
+            /* @__PURE__ */ jsxs("div", { className: "mt-12 hidden md:block overflow-hidden rounded-2xl border border-[#3c2a21] bg-[#201510] p-4 shadow-xl", children: [
+              /* @__PURE__ */ jsxs("div", { className: "mb-3 flex items-center justify-between", children: [
+                /* @__PURE__ */ jsxs("div", { className: "flex items-center gap-2", children: [
+                  /* @__PURE__ */ jsx(MapPin, { className: "h-4 w-4 text-emerald-400" }),
+                  /* @__PURE__ */ jsx("h3", { className: "text-sm font-bold uppercase tracking-wider text-[#ff9f68] font-serif", children: "Find Us at Larkspur Community Park" })
+                ] }),
+                /* @__PURE__ */ jsx(
+                  "a",
+                  {
+                    href: "https://maps.google.com/?q=39.230556,-104.883611",
+                    target: "_blank",
+                    rel: "noreferrer",
+                    className: "text-xs text-[#a68a76] hover:text-[#f7ede2] underline",
+                    children: "Open Google Maps"
+                  }
+                )
+              ] }),
+              /* @__PURE__ */ jsx(
+                "iframe",
+                {
+                  src: "https://maps.google.com/maps?q=39.230556,-104.883611&hl=en&z=15&output=embed",
+                  width: "100%",
+                  height: "320",
+                  style: { border: 0 },
+                  allowFullScreen: "",
+                  loading: "lazy",
+                  referrerPolicy: "no-referrer-when-downgrade",
+                  className: "w-full rounded-xl",
+                  title: "The Stand Larkspur Location"
+                }
+              )
+            ] })
           ] }),
           /* @__PURE__ */ jsx("div", { className: "fixed bottom-6 left-0 right-0 z-30 px-4 pointer-events-none pb-2 sm:pb-0", children: /* @__PURE__ */ jsx("div", { className: "mx-auto max-w-md pointer-events-auto", children: /* @__PURE__ */ jsxs(
             "a",
